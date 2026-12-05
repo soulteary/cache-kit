@@ -10,6 +10,13 @@ also changes the module path. The current one is
 
 ## [Unreleased]
 
+## [2.1.5] - 2026-12-05
+
+### Changed
+
+- Update the Redis adapter to `redis-kit` v1.8.5 and `go-redis/v9` v9.24.1.
+- Update the test Redis server, `miniredis/v2`, to v2.41.0.
+
 ## [2.1.4] — 2026-11-25
 
 ### Changed
@@ -280,7 +287,8 @@ Redis value guard both behave differently.
 
 Predate this file; see the git history.
 
-[Unreleased]: https://github.com/soulteary/cache-kit/compare/v2.1.4...HEAD
+[Unreleased]: https://github.com/soulteary/cache-kit/compare/v2.1.5...HEAD
+[2.1.5]: https://github.com/soulteary/cache-kit/compare/v2.1.4...v2.1.5
 [2.1.4]: https://github.com/soulteary/cache-kit/compare/v2.1.3...v2.1.4
 [2.1.3]: https://github.com/soulteary/cache-kit/compare/v2.1.2...v2.1.3
 [2.1.2]: https://github.com/soulteary/cache-kit/compare/v2.1.1...v2.1.2
